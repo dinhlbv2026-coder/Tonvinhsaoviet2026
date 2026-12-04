@@ -603,7 +603,7 @@ function ve_cho(){trinh_dung();sfx_dung();tk++;B.classList.remove('gom');dat('ch
   dung_nhac();nen_nhac();G.style.opacity=1;clearTimeout(ve_cho.h);ve_cho.h=setTimeout(function(){G.style.opacity=0},7000)}
 function bat_dau(){ac();dat('dem');daDem=-1;G.style.opacity=0;DU.textContent=CHU.dem;var tu=H1-HUT-DEM*NHIP;
   if(A2.paused){try{A.pause()}catch(e){}phat(A2,tu,.85);t0=performance.now()}else t0=performance.now()-(A2.currentTime-tu)*1000}
-function hien_so(n){SO.textContent=n;lai(SO,'d');lai(CH,'q');lai(SG,'s');sfx('dem',n<=1?1.15:.98,0,.04);NUTS.forEach(function(b){lai(b,'nhip')});phao_hoa(960,965,40);if(n<=3){lai(CP,'nhe');phao_hoa(300,300,100);phao_hoa(1620,300,100)}}
+function hien_so(n){SO.textContent=n;lai(SO,'d');lai(CH,'q');lai(SG,'s');sfx('dem',n<=1?1.73:1.47,0,.04);NUTS.forEach(function(b){lai(b,'nhip')});phao_hoa(960,965,40);if(n<=3){lai(CP,'nhe');phao_hoa(300,300,100);phao_hoa(1620,300,100)}}
 function ra_nut(){dat('nut');DU.textContent=CHU.nut;nhipTim=performance.now()+900;A2.volume=1}
 var HUT=6.0;   // giây: dòng LED chạy từ đáy màn vào ngôi sao, sao phóng to rồi mới bung
 function khoi_dong(){if(canh!=='dem')return;canh='cho_no';B.classList.add('hut');SO.classList.remove('d');SO.style.opacity=0;ac();tHut=performance.now();
